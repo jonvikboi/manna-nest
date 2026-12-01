@@ -34,6 +34,14 @@ export const recipes: Recipe[] = [
         category: "Mains",
         deliveryTime: "Delivered Fresh & Warm"
     },
+    {
+        id: "22",
+        title: "Chicken Pizza",
+        description: "A freshly baked, golden-crusted homemade pizza layered with rich tomato sauce, bubbling melted mozzarella, tender spiced chicken, crisp bell peppers, sweet onions, briny black and green olives, and zesty jalapeños, finished with aromatic herbs.",
+        image: "/images/pizza.jpg",
+        category: "Mains",
+        deliveryTime: "Delivered Fresh & Warm"
+    },
 
     // --- DISHES ---
     {
